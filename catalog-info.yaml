@@ -1,0 +1,18 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: backend-svc
+  description: "backend-svc of some svc"
+  annotations:
+    github.com/project-slug: oteemoPrudhvi/backend-svc
+    backstage.io/techdocs-ref: dir:.
+  tags:
+    - python
+  links:
+    - url: https://github.com/oteemoPrudhvi/backend-svc
+      title: Repository
+      icon: github
+spec:
+  type: library
+  lifecycle: experimental
+  owner: user:default/pediga-oteemo-com

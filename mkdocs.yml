@@ -1,0 +1,8 @@
+site_name: backend-svc
+site_description: "backend-svc of some svc"
+repo_url: https://github.com/oteemoPrudhvi/backend-svc
+edit_uri: edit/dev/docs/
+nav:
+  - Home: index.md
+plugins:
+  - techdocs-core
